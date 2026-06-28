@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# generated data + checkpoints (incl. any local/copyrighted training corpus)
+data/*.txt
+data/*.bin
+data/meta.json
+data/tokenizer.json
+out/
+out*/
+*.pt
+
+# os
+.DS_Store
+data/twopagers/
